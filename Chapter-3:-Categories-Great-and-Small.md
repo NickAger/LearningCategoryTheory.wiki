@@ -9,7 +9,7 @@ Every time you add a new arrow. You have to consider its composition with any ot
 ## Orders
 Completely different. A category where a morphism is a relation between objects; <= A set with a relation like this is called a __preorder__ => preorder is a category. __partial order__ a <= b & b <=a then a ==b. __total order__ or __linear order__ that any two objects are in relation with each other
 
-> A set of morphisms from object a to object b in a category C is called a hom-set and is written as C(a, b) (or, sometimes, HomC(a, b))
+> A set of morphisms from object a to object b in a category C is called a hom-set and is written as C(a, b) (or, sometimes, Hom<sub>C</sub>(a, b))
 
 ## Monoid as Set
 Difference between
