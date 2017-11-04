@@ -1,5 +1,3 @@
-Chapter 3: Categories Great and Small
-
 Categories come in all shapes and sizes as follows.
 
  ## No Objects
