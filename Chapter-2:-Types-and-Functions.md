@@ -11,4 +11,25 @@
 * You can declare a function that takes `Void` but can never call it.
 ```Haskell
 absurd :: Void -> a
-``
+```
+* Haskell type corresponding to a singleton set; `()` or in C++ `void`
+```Haskell
+f44 :: () -> Integer
+f44 () = 44
+```
+* Can think of `f44` as a different representation of the number `44`. Example of replacing explicit mention of the elements of a set by talking instead about functions (arrows):
+
+> Functions from unit to any type A are in one-to-one correspondence with the elements of that set A
+
+* Function that have unit return type, discards its argument:
+```Haskell
+fInt :: Integer -> ()
+fInt _ = ()
+```
+In fact is parametrically polymorphic as:
+```Haskell
+unit :: a -> ()
+unit _ = ()
+```
+
+
