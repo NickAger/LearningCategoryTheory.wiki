@@ -12,37 +12,37 @@ Completely different. A category where a morphism is a relation between objects;
 > A set of morphisms from object a to object b in a category C is called a hom-set and is written as C(a, b) (or, sometimes, Hom<sub>C</sub>(a, b))
 
 ## Monoid as Set
-Difference between
+Difference between:
 
-‘’’Haskell
+```Haskell
 mappend = (++)
-‘’’
+```
 And
 
-‘’’Haskell
+```Haskell
 mappend s1 s2 = (++) s1 s2
-‘’’
+```
 
 The first translated into equality of morphisms in category of **Hask**
 
-The later is called __extensional__ equality - for any two input strings the outputs of ‘mappend’ and ‘(++)’ are the same - also called point-wise equality.
+The later is called __extensional__ equality - for any two input strings the outputs of `mappend` and `(++)` are the same - also called point-wise equality.
 
 ## Monoid as Category
 Traditional definition of a Monoid:
 
-‘’’haskell
+```haskell
 class Monoid m where
           mempty  :: m
           mappend :: m -> m -> m
-‘’’
+```
 
-However ‘mappend’ can also be through of as
+However `mappend` can also be through of as:
 
-‘’’haskell
+```haskell
 mappend :: m -> (m -> m)
-‘’’
-Then 
-‘’’haskell
+```
+Then: 
+```haskell
 adder :: Int -> (Int -> Int)
 adder n = (n+)
 
@@ -52,11 +52,11 @@ addSeven = adder 7
 addTwelve = addFive . addSeven
 
 addIdentity = adder 0
-‘’’
+```
 
 For any number there is a function of adding __n__
 
-Can think of ‘mappend :: m -> (m -> m)’ mapping an element of a Monoid set to a function acting on that set.
+Can think of `mappend :: m -> (m -> m)` mapping an element of a Monoid set to a function acting on that set.
 
 Monoid is a single object category.
 
