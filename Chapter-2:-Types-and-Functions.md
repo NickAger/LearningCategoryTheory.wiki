@@ -7,3 +7,8 @@
 * Mathematical models of programs:
   * __Operational semantics__ describes mechanisms of program execution; a formalised ideal interpreter. Very hard to prove things using operational semantics; you have to "run it" through the idealised interpreter. Also mostly only used with simplified academic languages, not real life programming behemoths.
   * __Denotational semantics__ every programming construct is given a its mathematical interpretation. To prove a property of a program, you prove a mathematical theorem. Allows formal proofs of correctness. e.g. functions and algorithms in Haskell standard library come with proofs of correctness.
+* Haskell type corresponding to an empty set: `Void` a type not inhabited by any values.
+* You can declare a function that takes `Void` but can never call it.
+```Haskell
+absurd :: Void -> a
+``
