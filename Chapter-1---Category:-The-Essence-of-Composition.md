@@ -6,6 +6,5 @@
 * Composition in a category must support:
   * Associativity
   * Unit of composition; an arrow looping from the object back to itself
-
-## Programming
-* Working out how to compose programs; surface area should increase slower than the volume; the surface area 
+* Programming analogy for good composition: "surface area should increase slower than the volume; the surface area". Volume = implmentation; Surface area = abstract interface OO, function in FP.
+* Categories offer extreme abstraction; objects are nebulous entities; all you ever know is how it relates to other objects
