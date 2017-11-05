@@ -8,9 +8,9 @@
 
 > We’ll declare the composition as a funny infix operator, sometimes called the “fish”:
 
-^^^haskell
+```Haskell
       (>=>) :: (a -> Writer b) -> (b -> Writer c) -> (a -> Writer c)
-^^^
+```
 
 This category is known as a Kleisli category. Kleisli categories have objects as the types of the 7ndrlying programming language; morphisms from type A to type B are functions from A to toe driven fromB using the particular embellishment. Each Kleisli category fringes its won way of imposing such morphisms.
 
