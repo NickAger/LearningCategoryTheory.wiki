@@ -24,3 +24,7 @@ Either a Void
 ```
 
 is isomorphic to `a`. That's because there is no way to construct a `Right` version of this type -- there isbn't a value of the type `Void`. The only inhabitants of `Either a Void` are constructed using the `Left` constructors and they simply encapsulate a value of type `a`. So symbolically, `a + 0 = a`.
+
+## Challenges
+
+### 1. Show the isomorphism between `Maybe a` and `Either () a`
