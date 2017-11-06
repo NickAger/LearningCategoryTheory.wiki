@@ -46,7 +46,7 @@ eitherToMaybe (Right a) = Just a
 Implement the following as an OO style interface:
 
 ```haskell
-data Shape = Circle Float | React Float Float
+data Shape = Circle Float | Rect Float Float
 
 area :: Shape -> Float
 area (Circle r) = pi * r * r
