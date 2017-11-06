@@ -45,7 +45,7 @@ The terminal object is the initial object in the opposite category.
 
 ## Products
 
-> A **product** of two objects `a` and `b` is the object `c` equipped with two projections such that for any other object `c'` equipped with two projections there is a unique morphism `m` from `c'` to `c` that forborizes this projections.
+> A **product** of two objects `a` and `b` is the object `c` equipped with two projections such that for any other object `c'` equipped with two projections there is a unique morphism `m` from `c'` to `c` that factorizes those projections.
 
 Given any type `c` with two projections `p` and `q` (eg `fst`, `snd`), there is a unique `m` from `c` to the cartesian product `(a, b)` that factorizes them. In fact, it just combines `p` and `q` into a pair.
 
