@@ -69,8 +69,6 @@ Given any type `c` with two projections `p` and `q` (eg `fst`, `snd`), there is 
       j' = m . j
 ```
 
-Excerpt From: EpubPress. “Category Theory for Programmers.” iBooks. 
-
 ## Asymmetry
 
 Understanding:
