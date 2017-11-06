@@ -184,3 +184,12 @@ func factorizer<A,B,C>(i:((A)->C), j:((B)->C), e:Either<A,B>) -> C {
 
 factorizer(i: i, j: j, e: .left(5))
 factorizer(i: i, j: j, e: .right(true))
+```
+
+As the definition states for a coproduction that object c is “better” than object c’ that is equipped with the injections i’ and j’ if there is a morphism m from c to c’ that factorizes the injections. 
+
+We've shown that `func m` is such a morphism therefore `Either` is better than `Int`
+
+### 6. Showing `Either` is better #2
+See above
+
