@@ -134,4 +134,46 @@ circ (Square l) = 4 * l
 
 In Swift:
 
+```swift
+protocol Shape {
+    func area() -> Float
+    func circ() -> Float
+}
 
+struct Circle : Shape {
+    let radius: Float
+    
+    func area() -> Float {
+        return Float.pi * radius * radius
+    }
+    
+    func circ() -> Float {
+        return 2 * Float.pi * radius
+    }
+}
+
+struct Rect : Shape {
+    let d: Float
+    let h: Float
+    
+    func area() -> Float {
+        return d * h
+    }
+    
+    func circ() -> Float {
+        return 2 * (d + h)
+    }
+}
+
+struct Square : Shape {
+    let l: Float
+    
+    func area() -> Float {
+        return l * l
+    }
+    
+    func circ() -> Float {
+        return 4 * l
+    }
+}
+```
