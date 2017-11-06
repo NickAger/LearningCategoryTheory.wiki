@@ -42,3 +42,38 @@ eitherToMaybe (Left ()) = Nothing
 eitherToMaybe (Right a) = Just a
 ```
 
+### 2. Sum types using interface inheritance
+Implement the following as an OO style interface:
+
+```haskell
+data Shape = Circle Float | React Float Float
+
+area :: Shape -> Float
+area (Circle r) = pi * r * r
+area (Rect d h) = d * h
+```
+
+In Swift:
+
+```swift
+protocol Shape {
+    func area() -> Float
+}
+
+struct Circle : Shape {
+    let radius: Float
+    
+    func area() -> Float {
+        return Float.pi * radius * radius
+    }
+}
+
+struct Rect : Shape {
+    let d: Float
+    let h: Float
+    
+    func area() -> Float {
+        return d * h
+    }
+}
+```
