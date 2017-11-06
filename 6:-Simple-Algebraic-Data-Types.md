@@ -77,3 +77,6 @@ struct Rect : Shape {
     }
 }
 ```
+
+### Adding `circ` to calculate the circumference 
+
