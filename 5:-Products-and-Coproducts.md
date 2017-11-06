@@ -137,3 +137,11 @@ public enum Either<A, B> {
 let x = Either<String, Int>.left("Message")
 let y = Either<String, Int>.right(50)
 ```
+
+### 5. Showing `Either` is better
+Show that `Either` is a "better" coproduction than `int` equipped with two injections:
+
+```swift
+func i(n:Int) -> Int {
+
+}
