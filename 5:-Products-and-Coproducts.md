@@ -45,6 +45,8 @@ The terminal object is the initial object in the opposite category.
 
 ## Products
 
+> A **product** of two objects `a` and `b` is the object `c` equipped with two projections such that for any other object `c'` equipped with two projections there is a unique morphism `m` from `c'` to `c` that forborizes this projections.
+
 Given any type `c` with two projections `p` and `q` (eg `fst`, `snd`), there is a unique `m` from `c` to the cartesian product `(a, b)` that factorizes them. In fact, it just combines `p` and `q` into a pair.
 
 ```haskell
@@ -55,6 +57,31 @@ Given any type `c` with two projections `p` and `q` (eg `fst`, `snd`), there is 
 ## Coproduct
 
 Sum type
+
+## Asymmetry
+
+Understanding:
+
+> Notice that while the empty set has a unique morphism to any set (the absurd function), it has no morphisms coming back. The singleton set has a unique morphism coming to it from any set, but it also has outgoing morphisms to every set (except for the empty one). As we’ve seen before, these outgoing morphisms from the terminal object play a very important role of picking elements of other sets (the empty set has no elements, so there’s nothing to pick).
+
+Refresh: In the category of sets and functions, the initial object is the empty set:
+
+```haskell
+absurd :: Void -> a
+```
+
+and the terminal object:
+
+```haskell
+unit :: a -> ()
+unit _ = ()
+```
+
+Bartosz states above:
+
+
+https://stackoverflow.com/questions/38553622/inverse-of-the-absurd-function#38554657
+
 
 ## Challenges
 
@@ -70,4 +97,3 @@ Sum type
 
 ### 2. What is the product of two objects in a poset?
 * **poset** == partially ordered set
-
