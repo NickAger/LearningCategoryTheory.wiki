@@ -28,7 +28,7 @@ It is unique.
 ## Duality
 Difference between the initial object and the terminal object was the direction of the arrows.
 
-> For any category C we can define the opposite category C<super>op</super> just by reversing all the arrows. The opposite category automatically satisfies all the requirements of a category, as long as we simultaneously redefine composition.
+> For any category C we can define the opposite category C<sup>op</sup> just by reversing all the arrows. The opposite category automatically satisfies all the requirements of a category, as long as we simultaneously redefine composition.
 
 The terminal object is the initial object in the opposite category.
 
