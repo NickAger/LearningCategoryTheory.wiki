@@ -47,9 +47,10 @@ The terminal object is the initial object in the opposite category.
 
 Given any type `c` with two projections `p` and `q` (eg `fst`, `snd`), there is a unique `m` from `c` to the cartesian product `(a, b)` that factorizes them. In fact, it just combines `p` and `q` into a pair.
 
-
+```haskell
       m :: c -> (a, b)
       m x = (p x, q x)
+```
 
 ## Coproduct
 
