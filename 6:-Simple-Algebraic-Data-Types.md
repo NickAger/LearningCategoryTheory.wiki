@@ -1,1 +1,26 @@
-TODO
+## Product Types
+
+The unit type `()` is the unit of the product the same way `1` is the unit of multiplication. Pariing a value of some type `a` with a unit doesn't add any information:
+
+```haskell
+(a,())
+```
+
+is isomorphic to `a`:
+
+```haskell
+rho :: (a, ()) -> a
+rho (x, ()) = x
+
+rho_inv :: a -> (a, ())
+rho_inv x = (x, ())
+```
+
+## Sum Types
+In terms of types, we have `Either` as the monodical operator and `Void`, the uninhabited type, as its neutral element. You can think of `Either` as plus and `Void` as zero. Adding `Void` to a sum type doesn't change its content. For instance:
+
+```haskell
+Either a Void
+```
+
+is isomorphic to `a`. That's because there is no way to construct a `Right` version of this type -- there isbn't a value of the type `Void`. The only inhabitants of `Either a Void` are constructed using the `Left` constructors and they simply encapsulate a value of type `a`. So symbolically, `a + 0 = a`.
