@@ -7,9 +7,9 @@ Objects in a category are defined by their relationship to other objects ; their
 
 In the category of sets and functions, the initial object is the empty set:
 
-‘’’haskell
+```haskell
 absurd :: Void -> a
-‘’’
+```
 
 ** Terminal Object
 object a is “more terminal” than object b if there is a morphism going from b to a
