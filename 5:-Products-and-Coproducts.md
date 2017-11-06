@@ -77,10 +77,21 @@ unit :: a -> ()
 unit _ = ()
 ```
 
-Bartosz states above:
+why is it impossible to produce the opposite of `absurd`. Imagine that such a function existed:
 
+```haskell
+drusba :: a -> Void
+```
 
-https://stackoverflow.com/questions/38553622/inverse-of-the-absurd-function#38554657
+then you could do:
+
+```
+GHCi> drusba (5 :: Int)
+```
+
+...thereby creating a value of type Void, which is impossible.
+
+* See: https://stackoverflow.com/questions/38553622/inverse-of-the-absurd-function#38554657
 
 
 ## Challenges
