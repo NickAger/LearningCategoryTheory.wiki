@@ -47,6 +47,9 @@ The terminal object is the initial object in the opposite category.
 
 > A **product** of two objects `a` and `b` is the object `c` equipped with two projections such that for any other object `c'` equipped with two projections there is a unique morphism `m` from `c'` to `c` that factorizes those projections.
 
+OR more explicitly
+> A product of objects `a` and `b` is the object `c` equipped with morphisms `p :: c -> a` and `q :: c -> b` exist, such that for any other object `c'` (with morphisms `p' :: c' -> a` and `q' :: c' -> b`), there exists a morphism `m :: c' -> c` such that `p' = p . m` and `q' = q . m`.
+
 Given any type `c` with two projections `p` and `q` (eg `fst`, `snd`), there is a unique `m` from `c` to the cartesian product `(a, b)` that factorizes them. In fact, it just combines `p` and `q` into a pair.
 
 ```haskell
