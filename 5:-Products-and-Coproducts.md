@@ -62,6 +62,15 @@ Given any type `c` with two projections `p` and `q` (eg `fst`, `snd`), there is 
 * Sum type
 * Canonical implementation of the coproduct in Haskell is `Either`
 
+> The ranking is also inverted: object `c` is “better” than object `c’` that is equipped with the injections `i’` and `j’` if there is a morphism `m` from `c` to `c’` that factorizes the injections:
+
+```haskell
+      i' = m . i
+      j' = m . j
+```
+
+Excerpt From: EpubPress. “Category Theory for Programmers.” iBooks. 
+
 ## Asymmetry
 
 Understanding:
