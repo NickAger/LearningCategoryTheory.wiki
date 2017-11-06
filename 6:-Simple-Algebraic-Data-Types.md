@@ -78,7 +78,7 @@ struct Rect : Shape {
 }
 ```
 
-### Adding `circ` to calculate the circumference 
+### 3. Adding `circ` to calculate the circumference 
 
 ```swift
 // Exercise 3
@@ -113,3 +113,6 @@ struct Rect : Shape {
     }
 }
 ```
+
+### 4. Adding a new shape `Square`
+
