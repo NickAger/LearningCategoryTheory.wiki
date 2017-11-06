@@ -181,3 +181,22 @@ struct Square : Shape {
 ### 5. Show that `a + a = 2 * a` for types
 up to isomorphism:
 
+using the translation table:
+```haskell
+Either a a = (Bool, a)
+```
+
+writing the isomorphisms:
+
+```haskell
+module Exercise5 where
+  
+eitherToPair :: Either a a -> (Bool, a)
+eitherToPair (Left x) = (False, x)
+eitherToPair (Right x) = (True, x)
+
+pairToEither :: (Bool, a) -> Either a a
+pairToEither (False, x) = Left x
+pairToEither (True, x) = Right x
+```
+
