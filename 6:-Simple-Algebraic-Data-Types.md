@@ -177,3 +177,7 @@ struct Square : Shape {
     }
 }
 ```
+
+### 5. Show that `a + a = 2 * a` for types
+up to isomorphism:
+
