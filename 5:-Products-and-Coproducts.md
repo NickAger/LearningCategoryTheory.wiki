@@ -111,3 +111,6 @@ GHCi> drusba (5 :: Int)
 
 ### 2. What is the product of two objects in a poset?
 * **poset** == partially ordered set
+* I cheated: https://stackoverflow.com/questions/38673963/products-and-coproducts-in-posets
+
+So, a product of two objects in a poset is actually the greatest object which is both smaller than both (also called the greatest lower bound). It is worth noting that in a total ordering, this corresponds to the function min(a, b), since every object must be relateable to any other object 
