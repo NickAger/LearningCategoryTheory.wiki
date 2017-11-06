@@ -28,3 +28,17 @@ is isomorphic to `a`. That's because there is no way to construct a `Right` vers
 ## Challenges
 
 ### 1. Show the isomorphism between `Maybe a` and `Either () a`
+
+```haskell
+-- Show the isomorphism between Maybe a and Either () a
+module Exercise1 where
+
+maybeToEither :: Maybe a -> Either () a
+maybeToEither Nothing = Left ()
+maybeToEither (Just a) = Right a
+
+eitherToMaybe :: Either () a -> Maybe a 
+eitherToMaybe (Left ()) = Nothing
+eitherToMaybe (Right a) = Just a
+```
+
