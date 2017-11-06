@@ -96,6 +96,11 @@ GHCi> drusba (5 :: Int)
 
 * See: https://stackoverflow.com/questions/38553622/inverse-of-the-absurd-function#38554657
 
+### HELP
+I still don't understand:
+> The singleton set has a unique morphism coming to it from any set, but it also has **outgoing morphisms to every set** (except for the empty one)
+
+
 
 ## Challenges
 
