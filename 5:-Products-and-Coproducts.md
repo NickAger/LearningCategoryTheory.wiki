@@ -66,9 +66,8 @@ Sum type
 5. This proves that `f` and `g` must be the inverse of each other. Therefore any two terminal objects are isomorphic.
 6. But only providing we stipulate **unique isomorphism**, that is terminal objects can only have one isomorphism between two terminal objects as the terminal object is defined as only having unique morphisms.
 
-**Question:** Does that mean that there are always a minimum of two terminal and two initial objects? What would be a real-world example?
+**Question:** Does that mean that if there is more than one terminal or initial objects they will or be isomorphic? OR does it mean that there are always a minimum of two terminal and two initial objects? What would be a real-world example?
 
 ### 2. What is the product of two objects in a poset?
 * **poset** == partially ordered set
-
 
