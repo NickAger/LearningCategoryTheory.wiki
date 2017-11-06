@@ -64,7 +64,7 @@ Sum type
 3. The composition `f∘g` must be a morphism from `t1` to `t1`. But `t1` is terminal so there can only be one morphism going from `t1` to `t1`. Since we are in a category, we know that there is an identity morphism from `t1` to `t1`, and since there is room for only one, that must be it. Therefore `f∘g` is equal to identity.
 4. Similarly, `g∘f` must be equal to identity, because there can be only one morphism from `t2` back to `t2`. 
 5. This proves that `f` and `g` must be the inverse of each other. Therefore any two terminal objects are isomorphic.
-6. But only providing we stipulate **unique isomorphism**, that is the terminal objects can only have one isomorphism between two terminal objects as the terminal object is defined as only having unique morphisms.
+6. But only providing we stipulate **unique isomorphism**, that is terminal objects can only have one isomorphism between two terminal objects as the terminal object is defined as only having unique morphisms.
 
 ### 2. What is the product of two objects in a poset?
 * **poset** == partially ordered set
