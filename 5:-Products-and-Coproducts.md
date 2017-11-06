@@ -120,3 +120,7 @@ I still don't understand:
 * I cheated: https://stackoverflow.com/questions/38673963/products-and-coproducts-in-posets
 
 So, a product of two objects in a poset is actually the greatest object which is both smaller than both (also called the greatest lower bound). It is worth noting that in a total ordering, this corresponds to the function min(a, b), since every object must be relateable to any other object 
+
+### 3. What is the coproduction of two objects in a poset?
+Any cheating:
+> The coproduct corresponds to the smallest object greater than or equal to both a and b
