@@ -142,6 +142,38 @@ let y = Either<String, Int>.right(50)
 Show that `Either` is a "better" coproduction than `int` equipped with two injections:
 
 ```swift
+// Exercise 5: Show that Either is better coproduct than `int` equipped with the following two injections:
 func i(n:Int) -> Int {
-
+    return n
 }
+
+func j(b:Bool) -> Int {
+    return b ? 0 : 1
+}
+
+func m(e: Either<Int,Bool>) -> Int {
+    switch e {
+    case .left(let a):
+        return i(n:a)
+    case .right(let b):
+        return j(b:b)
+    }
+}
+
+/*
+ factorizer :: (a -> c) -> (b -> c) -> Either a b -> c
+ factorizer i j (Left a)  = i a
+ factorizer i j (Right b) = j b
+ 
+ */
+func factorizer<A,B,C>(i:((A)->C), j:((B)->C), e:Either<A,B>) -> C {
+    switch e {
+    case .left(let a):
+        return i(a)
+    case .right(let b):
+        return j(b)
+    }
+}
+
+factorizer(i: i, j: j, e: .left(5))
+factorizer(i: i, j: j, e: .right(true))
