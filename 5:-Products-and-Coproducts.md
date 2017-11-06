@@ -11,17 +11,17 @@ In the category of sets and functions, the initial object is the empty set:
 absurd :: Void -> a
 ```
 
-** Terminal Object
+## Terminal Object
 object a is “more terminal” than object b if there is a morphism going from b to a
 
-> The **terminal object** is the object with one and only one morphism coming to it from any object in the category
+> **The** terminal object is the object with one and only one morphism coming to it from any object in the category
 
 In the category of sets the terminal object is a singleton corresponding to the unit type in Haskell:
 
-‘’’haskell
+```haskell
 unit :: a -> ()
 unit _ = ()
-‘’’
+```
 
 It is unique.
 
