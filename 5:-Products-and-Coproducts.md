@@ -59,7 +59,8 @@ Given any type `c` with two projections `p` and `q` (eg `fst`, `snd`), there is 
 
 ## Coproduct
 
-Sum type
+* Sum type
+* Canonical implementation of the coproduct in Haskell is `Either`
 
 ## Asymmetry
 
