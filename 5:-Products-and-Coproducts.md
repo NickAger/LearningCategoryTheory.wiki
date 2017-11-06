@@ -122,5 +122,18 @@ I still don't understand:
 So, a product of two objects in a poset is actually the greatest object which is both smaller than both (also called the greatest lower bound). It is worth noting that in a total ordering, this corresponds to the function min(a, b), since every object must be relateable to any other object 
 
 ### 3. What is the coproduction of two objects in a poset?
-Any cheating:
+Cheating again:
 > The coproduct corresponds to the smallest object greater than or equal to both a and b
+
+### 4. Implement `Either` in another language
+
+Swift:
+```swift
+public enum Either<A, B> {
+    case left(A)
+    case right(B)
+}
+
+let x = Either<String, Int>.left("Message")
+let y = Either<String, Int>.right(50)
+```
