@@ -104,10 +104,15 @@ GHCi> drusba (5 :: Int)
 
 * See: https://stackoverflow.com/questions/38553622/inverse-of-the-absurd-function#38554657
 
-### HELP
-I still don't understand:
+I initially didn't understand:
 > The singleton set has a unique morphism coming to it from any set, but it also has **outgoing morphisms to every set** (except for the empty one)
+Consider:
+```haskell
+f44 :: () -> Integer
+f44 () = 44
+```
 
+> Notice that every function of unit is equivalent to picking a single element from the target type (here, picking the Integer 44). In fact you could think of f44 as a different representation for the number 44. This is an example of how we can replace explicit mention of elements of a set by talking about functions (arrows) instead. Functions from unit to any type A are in one-to-one correspondence with the elements of that set A
 
 
 ## Challenges
@@ -192,4 +197,3 @@ We've shown that `func m` is such a morphism therefore `Either` is better than `
 
 ### 6. Showing `Either` is better #2
 See above
-
