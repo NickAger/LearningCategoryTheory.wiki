@@ -1,4 +1,4 @@
-_Functorial_ acts on a morphism like an honest functor
+A _Functorial_ acts on a morphism like an honest functor
 * type constructor correspond to mapping’s berween objects in a category
 * Functors which include mapping’s between morphisms
 * Functors are morphisms in _Cat_ (the category of categories) so can think of them like functions such as;
