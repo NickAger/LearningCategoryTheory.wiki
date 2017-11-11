@@ -1,5 +1,5 @@
 A _Functorial_ acts on a morphism like an honest functor
-* type constructor correspond to mapping’s berween objects in a category
+* Type constructors correspond to mapping’s berween objects in a category
 * Functors which include mapping’s between morphisms
 * Functors are morphisms in _Cat_ (the category of categories) so can think of them like functions such as;
 * Functions can have two arguments; a _bifunctor_ maps pairs of objects one from a category C and one from acategory D into category E (C x D)
