@@ -1,4 +1,4 @@
-> Reminder **Set** from 2.3
+> **Set** - Reminder from 2.3
 > 
 >  The great thing is that there is a category of sets, which is called **𝐒𝐞𝐭**, and we’ll just work with it. In 𝐒𝐞𝐭, objects are sets and morphisms (arrows) are functions.
 > 
