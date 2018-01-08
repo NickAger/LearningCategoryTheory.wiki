@@ -20,3 +20,9 @@
 ### Function objects vs Morphisms
 Functions are morphisms, and function types are objects.
 
+### Cartesian Closed Categories
+A cartesian closed category must contain:
+1. The terminal object,
+2. A product of any pair of objects, and
+3. An exponential for any pair of objects.
+
