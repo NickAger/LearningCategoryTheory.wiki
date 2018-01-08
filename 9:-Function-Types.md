@@ -26,3 +26,4 @@ A cartesian closed category must contain:
 2. A product of any pair of objects, and
 3. An exponential for any pair of objects.
 
+Cartesian closed categories provide models for the simply typed lambda calculus, which forms the basis of all typed programming languages.
