@@ -12,4 +12,6 @@
 > A coproduct of two objects a and b is the object c equipped with two injections such that for any other object c’ equipped with two injections there is a unique morphism m from c to c’ that factorizes those injections.
 
 ### 9 Hom-Set
-> A function type a->b is a set of morphisms between objects a and b. A set of morphisms between two objects in any category is called a hom-set. It just so happens that in the category **Set** every hom-set is itself an object in the same category because it is, after all, a set.
+> A function type a->b is a set of morphisms between objects a and b. A set of morphisms between two objects in any category is called a hom-set. It just so happens that in the category **Set** every _hom-set_ is itself an object in the same category because it is, after all, a set.
+>
+> The same is not true of other categories where _hom-sets_ are external to a category. They are even called _external hom-sets_.
