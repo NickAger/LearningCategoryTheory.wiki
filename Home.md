@@ -29,3 +29,6 @@ From: http://www.math3ma.com/mathema/2017/1/17/what-is-category-theory-anyway
 > The advantage of ignoring details is that your attention is diverted from the actual objects to the relationships between them (that is, on the morphisms). Naturally, then, you're prompted to also ask about relationships between categories. These are called functors. But why stop there? What about the relationships between those relationships? These are called natural transformations.
 >
 > As pie-in-the-sky as this may sound, these ideas---categories, functors, and natural transformations---lead to a treasure trove of theory that shows up almost everywhere.
+
+# Other Links
+* [Seven Sketches in Compositionality: An Invitation to Applied Category Theory](https://arxiv.org/pdf/1803.05316.pdf)
