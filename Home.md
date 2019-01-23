@@ -32,6 +32,8 @@ From: http://www.math3ma.com/mathema/2017/1/17/what-is-category-theory-anyway
 
 # Other Links
 * [Seven Sketches in Compositionality: An Invitation to Applied Category Theory](https://arxiv.org/pdf/1803.05316.pdf)
+* [math3ma.com category theory category!](https://www.math3ma.com/categories/category-theory)
+* [Notes on Applied Category Theory](https://www.math3ma.com/blog/notes-on-act)
 
 ## Philip Wadler links
 
@@ -80,4 +82,3 @@ Hmm - sounds promising, but after a brief glance, I thought it looked quite adva
 
 - [Hask](https://wiki.haskell.org/Hask)
 - [Where do values fit in Category of Hask?](https://stackoverflow.com/questions/17380379/where-do-values-fit-in-category-of-hask#17381019)
-
